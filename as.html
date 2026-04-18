@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sung Jin-Woo | Homepage</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <style>
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins', sans-serif;
+    }
+
+    body{
+      min-height:100vh;
+      background:linear-gradient(135deg,#000000,#003399,#0066cc,#6600cc);
+      color:#fff;
+      overflow:hidden;
+    }
+
+    /* NAVBAR */
+    header{
+      display:flex;
+      justify-content:space-between;
+      align-items:center;
+      padding:20px 60px;
+    }
+
+    header .logo{
+      font-weight:700;
+      letter-spacing:1px;
+    }
+
+    header ul{
+      display:flex;
+      list-style:none;
+      gap:30px;
+    }
+
+    header ul li a{
+      color:#fff;
+      text-decoration:none;
+      font-size:14px;
+      opacity:.8;
+    }
+
+    header ul li a:hover{
+      opacity:1;
+    }
+
+    .right-nav{
+      display:flex;
+      gap:20px;
+      align-items:center;
+    }
+
+    .btn{
+      padding:8px 18px;
+      border:1px solid rgba(255,255,255,.4);
+      border-radius:20px;
+      color:#fff;
+      text-decoration:none;
+      font-size:13px;
+    }
+
+    /* MAIN */
+    .container{
+      display:grid;
+      grid-template-columns:1.1fr .9fr;
+      align-items:center;
+      height:calc(100vh - 90px);
+      padding:0 60px;
+    }
+
+    .content h4{
+      font-weight:400;
+      opacity:.8;
+      margin-bottom:10px;
+    }
+
+    .rank{
+      display:flex;
+      align-items:center;
+      gap:10px;
+      margin-bottom:15px;
+    }
+
+    .rank span{
+      font-size:28px;
+      font-weight:700;
+      color:#ffd369;
+    }
+
+    .content h1{
+      font-size:48px;
+      line-height:1.2;
+      margin-bottom:10px;
+    }
+
+    .content h1 small{
+      display:block;
+      font-size:18px;
+      font-weight:400;
+      opacity:.8;
+    }
+
+    .content p{
+      font-size:14px;
+      opacity:.75;
+      max-width:500px;
+      line-height:1.7;
+      margin-top:20px;
+    }
+
+    /* CHARACTER IMAGE */
+    .character{
+      position:relative;
+      text-align:right;
+    }
+
+    .character img{
+      height: 1000px;
+      filter:drop-shadow(0 0 40px rgba(0,0,0,.8));
+      margin-right: 150px;
+    }
+
+    /* ABOUT PANEL */
+    .about{
+      position:absolute;
+      right:60px;
+      top:140px;
+      text-align:left;
+    }
+
+    .about h3{
+      font-size:16px;
+      margin-bottom:15px;
+      letter-spacing:1px;
+    }
+
+    .about ul{
+      list-style:none;
+    }
+
+    .about ul li{
+      font-size:13px;
+      opacity:.75;
+      margin-bottom:8px;
+    }
+
+    /* PARTICLES */
+  .sparks span{
+  position: absolute;
+  width: 3px;
+  height: 3px;
+  background: orange;
+  box-shadow: 0 0 12px orange;
+  animation: float 2.5s linear infinite; /* SPEED INCREASED */
+  bottom: -10px;
+  opacity: 0.8;
+}
+
+@keyframes float{
+  from{
+    transform: translateY(0);
+    opacity: 1;
+  }
+  to{
+    transform: translateY(-900px);
+    opacity: 0;
+  }
+}
+
+
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">SOLO LEVELING</div>
+  <ul>
+    <li><a href="#">Home</a></li>
+    <li><a href="#">Characters</a></li>
+    <li><a href="#">Help</a></li>
+  </ul>
+  <div class="right-nav">
+    <a href="#" class="btn">Sign Up</a>
+  </div>
+</header>
+
+<section class="container">
+  <div class="content">
+    <div class="rank">
+      <span>S</span>
+      <h4>Rank</h4>
+    </div>
+
+    <h1>
+      SUNG JIN WOO
+      <small>(성진우)</small>
+    </h1>
+
+    <p>
+      Sung Jin-Woo is the protagonist of Solo Leveling. He was previously known as the World's Weakest Hunter and later became the Shadow Monarch.
+      After surviving the Double Dungeon, he awakened as a Player and gained the power to level up endlessly.
+    </p>
+  </div>
+
+  <div class="character">
+    <!-- Replace image path with your own -->
+    <img src="Sung-Jin-Woo-Solo-Leveling-anime-web-novel-webtoon-transparent-PNG-image-jpg-removebg-preview.png" alt="Sung Jin Woo">
+
+    <div class="about">
+      <h3>ABOUT</h3>
+      <ul>
+        <li>Affiliation</li>
+        <li>Status</li>
+        <li>Relationships</li>
+        <li>Skills</li>
+        <li>Weapons & EQs</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- sparks -->
+<div class="sparks">
+  <span style="left:5%; animation-delay:0s;"></span>
+  <span style="left:10%; animation-delay:1s;"></span>
+  <span style="left:15%; animation-delay:2s;"></span>
+  <span style="left:20%; animation-delay:0.5s;"></span>
+  <span style="left:25%; animation-delay:1.5s;"></span>
+  <span style="left:30%; animation-delay:2.5s;"></span>
+  <span style="left:35%; animation-delay:0.8s;"></span>
+  <span style="left:40%; animation-delay:1.2s;"></span>
+  <span style="left:45%; animation-delay:2.8s;"></span>
+  <span style="left:50%; animation-delay:0.3s;"></span>
+  <span style="left:55%; animation-delay:1.7s;"></span>
+  <span style="left:60%; animation-delay:2.2s;"></span>
+  <span style="left:65%; animation-delay:0.6s;"></span>
+  <span style="left:70%; animation-delay:1.9s;"></span>
+  <span style="left:75%; animation-delay:2.9s;"></span>
+  <span style="left:80%; animation-delay:0.4s;"></span>
+  <span style="left:85%; animation-delay:1.4s;"></span>
+  <span style="left:90%; animation-delay:2.4s;"></span>
+</div>
+
+
+</body>
+<script>
+  const sparks = document.querySelector('.sparks');
+
+  for(let i = 0; i < 120; i++){   // 🔥 CHANGE NUMBER FOR MORE SPARKS
+    const span = document.createElement('span');
+    span.style.left = Math.random() * 100 + '%';
+    span.style.animationDelay = Math.random() * 2 + 's';
+    span.style.animationDuration = (1 + Math.random() * 2) + 's';
+    sparks.appendChild(span);
+  }
+</script>
+
+</html>
